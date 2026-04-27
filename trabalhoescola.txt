@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site de Cinema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎬 CineTop</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Meus Filmes Favoritos</h2>
+        <div class="vitrine">
+            <div class="card" onclick="mostrarAlerta('Vingadores')">
+                <img src="https://image.tmdb.org/t/p/w500/RYMqyWHTeS7mGv96p7vC9PJu0t.jpg" alt="Vingadores">
+                <h3>Vingadores</h3>
+            </div>
+
+            <div class="card" onclick="mostrarAlerta('Avatar')">
+                <img src="https://image.tmdb.org/t/p/w500/8Y736X9p7SnoenmYpjsS7pAt98T.jpg" alt="Avatar">
+                <h3>Avatar</h3>
+            </div>
+
+            <div class="card" onclick="mostrarAlerta('O Rei Leão')">
+                <img src="https://image.tmdb.org/t/p/w500/bYv8S985V99TdfaVwS2asE7OshU.jpg" alt="Rei Leão">
+                <h3>O Rei Leão</h3>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - CineTop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎬 CineTop</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Mande uma Mensagem</h2>
+        <form id="formContato" class="formulario">
+            <label>Seu Nome:</label>
+            <input type="text" id="nome" required placeholder="Digite aqui...">
+
+            <label>Seu E-mail:</label>
+            <input type="email" id="email" required placeholder="email@exemplo.com">
+
+            <label>Sua Mensagem:</label>
+            <textarea id="mensagem" rows="4"></textarea>
+
+            <button type="submit">Enviar Agora</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    background-color: #000000;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #ff0000; /* Vermelho */
+    padding: 20px;
+    border-bottom: 5px solid #ffd700; /* Dourado */
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.vitrine {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    padding: 10px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+input, textarea, button {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background-color: #ffd700;
+    color: black;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+function mostrarAlerta(filme) {
+    alert("Você escolheu o filme: " + MÁGICAS);
+}
+
+const form = document.getElementById('formContato');
+if(form) {
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const MÁGICAS = document.getElementById('MÁGICAS').value;
+        alert("Obrigado " + MÁGICAS + "! Recebemos sua mensagem.");
+    });
+}
